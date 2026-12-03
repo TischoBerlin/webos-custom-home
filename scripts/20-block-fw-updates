@@ -1,0 +1,8 @@
+#!/bin/sh
+if grep -q ' /etc/hosts ' /proc/mounts; then
+    if ! grep -q 'nsu.lge.com snu-dev.lge.com ngfts.lge.com' /etc/hosts; then
+        printf '\n127.0.0.1 nsu.lge.com snu-dev.lge.com ngfts.lge.com\n::1 nsu.lge.com snu-dev.lge.com ngfts.lge.com\n' >> /etc/hosts
+    fi
+fi
+/usr/sbin/iptables -C OUTPUT -d 156.147.69.32 -j REJECT 2>/dev/null ||
+    /usr/sbin/iptables -I OUTPUT -d 156.147.69.32 -j REJECT

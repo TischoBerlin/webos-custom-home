@@ -1,0 +1,31 @@
+#!/bin/sh
+L=/media/developer/launcher-home-prep
+TARGET=/usr/bin/com.webos.app.home
+LOG=/tmp/custom-home-boot.log
+[ -x "$L/home-standin.sh" ] || exit 1
+[ -s "$L/wam-launch.json" ] || exit 1
+echo "$(date) Homebrew hook started" >> "$LOG"
+if ! grep -q " $TARGET " /proc/mounts; then
+    mount --bind "$L/home-standin.sh" "$TARGET" || exit 1
+fi
+(
+    i=0
+    while [ "$i" -lt 30 ]; do
+        for p in /proc/[0-9]*; do
+            pid=${p#/proc/}
+            [ -r "$p/cmdline" ] || continue
+            exe=$(readlink "$p/exe" 2>/dev/null)
+            [ "$exe" = "$TARGET" ] || continue
+            magic=$(head -c 4 "$p/exe" 2>/dev/null | od -An -tx1 | tr -d ' \n')
+            if [ "$magic" = "7f454c46" ]; then
+                echo "$(date) Native Home found: PID $pid" >> "$LOG"
+                kill -TERM "$pid" 2>/dev/null
+                exit 0
+            fi
+        done
+        sleep 2
+        i=$((i + 1))
+    done
+    echo "$(date) Boot check finished" >> "$LOG"
+) >/dev/null 2>&1 &
+exit 0
