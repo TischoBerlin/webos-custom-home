@@ -13,3 +13,7 @@ This verifies the patch workflow, not upstream release provenance, full package 
 Both inspected IPKs contain launcher MIT, Preact MIT and Inter OFL license files. The launcher license expressly excludes third-party material referenced in THIRD_PARTY_NOTICES.md, which is absent from both archives. Binary redistribution remains on hold; replacing icons alone does not establish clearance for all remaining material. Preserve all license notices in local builds.
 
 The neutral candidate remains experimental and unpublished. Its SHA-256 was independently recomputed as `a5fb06acdf3dc88df83a73de775bb3e3a9f740dcaf5dcc7a8d874694d33e0d7f`.
+
+## Original package cross-check
+
+The supplied `works.partridge.webos-launcher_1.0.0_all.ipk` has SHA-256 `a0056b89aa2a3396e766e20431c9ea09cc5d3ee1ee9c80e5be56e94e87fee64f`. Its extracted app.js is 43016 bytes and matches the expected input hash above. GNU patch with --batch --forward --fuzz=0 -p1 returned 0; output is byte-identical to the modified package's 42010-byte app.js. Only app.js and appinfo.json differ inside the application; package registration paths also differ. All three bundled license files are byte-identical across the two packages. The JS contains an embedded PNG data URI whose redistribution rights remain unverified. Official upstream release provenance is not established by the filename or hash alone. ares-package is unavailable in the test environment; a full SDK build remains unverified.
