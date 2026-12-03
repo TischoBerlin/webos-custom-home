@@ -1,0 +1,15 @@
+# Verification report — 2026-12-03
+
+The Python patch script was executed locally using Python 3 and GNU patch. Its Git blob SHA matched the repository version: `66b8430cbdb9f36b5b967136eaea2a213511c3a1`.
+
+- PASS: original JavaScript reconstructed from the patch (43,016 bytes), SHA-256 `af9cb2c658484c76c3148c1e900b39e83fd910e5ae1033dda6ff8c8a75538269`.
+- PASS: script produced 42,010 bytes, SHA-256 `d1ab20042d08a718db211607221239b2dc3cfe238d37949e2d0279d5eafccfa8`.
+- PASS: output byte-for-byte identical to assets/app.js in both local IPKs.
+- PASS: already patched and incompatible input rejected with nonzero exit status and unchanged input bytes.
+
+This verifies the patch workflow, not upstream release provenance, full package creation or installation of a newly built IPK.
+
+## Redistribution review
+Both inspected IPKs contain launcher MIT, Preact MIT and Inter OFL license files. The launcher license expressly excludes third-party material referenced in THIRD_PARTY_NOTICES.md, which is absent from both archives. Binary redistribution remains on hold; replacing icons alone does not establish clearance for all remaining material. Preserve all license notices in local builds.
+
+The neutral candidate remains experimental and unpublished. Its SHA-256 was independently recomputed as `a5fb06acdf3dc88df83a73de775bb3e3a9f740dcaf5dcc7a8d874694d33e0d7f`.
