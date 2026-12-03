@@ -39,3 +39,7 @@ ares-package -o "$WORK/output" "$APP"
 Retain all original assets and license notices in the local copy. Do not redistribute third-party assets without permission. Install the resulting IPK using [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop). Test the standalone launcher first, then follow README for manual WAM validation, boot hooks and recovery.
 
 The JavaScript checksums have been verified against the recovered patch. The full packaging workflow and installation of a newly built IPK remain untested. Do not treat this as a verified reproducible release.
+
+## Obtaining the original application
+
+Use the [original project releases](https://github.com/partridgeworks/webos-launcher/releases) as the starting point. The exact compatible release is not independently established; the input SHA-256 check in the patch script is mandatory. Full SDK packaging has not been verified. No prebuilt modified IPK is provided.
