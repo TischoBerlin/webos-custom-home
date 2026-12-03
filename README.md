@@ -1,4 +1,4 @@
-# webOS Custom Home & Firmware Shield
+# webOS Custom Home & Firmware Shield - Standin to avoid original launcher
 
 
 > [!WARNING]
@@ -33,6 +33,8 @@
 
 *Custom Home Launcher running on the LG 55NANO919PA — AI-enhanced photograph for illustration, not an unaltered screenshot.*
 
+Main goal of this project was to implement a custom launcher as standin for the original one. 
+
 The recovered launcher carries an MIT license (Copyright (c) 2026 webos-launcher contributors), with third-party assets excluded. See [credits](CREDITS.md). Binary redistribution remains pending review.
 
 Community field notes from a rooted LG webOS television, December 2026. Revision 0.5 — documentation and patch preview (review draft).
@@ -49,7 +51,7 @@ Reference files: [manifest](config/appinfo.json), [WAM descriptor](config/wam-la
 
 ## Results
 
-- Custom launcher displayed as a home window, with working apps, sources and clock.
+- Custom launcher displayed as a home window, with working apps, sources and clock. Original startpage/launcher no longer displayed at all.
 - Home button mapped to the custom launcher through LG Input Hook (key code 773 on the tested TV).
 - Return to launcher after closing apps and QuickStart+ wake tested successfully.
 - Cold boot may initially display the previous HDMI input for approximately 15 seconds.
