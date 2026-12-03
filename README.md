@@ -33,8 +33,12 @@
 
 *Custom Home Launcher running on the LG 55NANO919PA — AI-enhanced photograph for illustration, not an unaltered screenshot.*
 
+
+
 **Main goal of this project was to implement a custom launcher as standin for the original one. Just wanted to provide my experience after weeks of fighting and hundrets of prompts :o)
-Would have been not possible without all the great documentations from HomebrewChannel and CleanYourTV.** 
+Would have been not possible without all the great documentations from [webOS Homebrew community](https://github.com/webosbrew) and [CleanYourTV](https://github.com/lasharor/cleanyourtv-WebOS).** 
+
+
 
 The recovered launcher carries an MIT license (Copyright (c) 2026 webos-launcher contributors), with third-party assets excluded. See [credits](CREDITS.md). Binary redistribution remains pending review.
 
