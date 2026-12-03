@@ -29,6 +29,10 @@
 
 **Our heartfelt thanks to the [webos-launcher contributors](https://github.com/partridgeworks/webos-launcher). Their work makes this project possible.** Please visit and support the original project. This independent Home integration is not an official upstream release.
 
+![Custom Home Launcher preview](launcher-preview.png)
+
+*Custom Home Launcher running on the LG 55NANO919PA — AI-enhanced photograph for illustration, not an unaltered screenshot.*
+
 The recovered launcher carries an MIT license (Copyright (c) 2026 webos-launcher contributors), with third-party assets excluded. See [credits](CREDITS.md). Binary redistribution remains pending review.
 
 Community field notes from a rooted LG webOS television, December 2026. Revision 0.5 — documentation and patch preview (review draft).
