@@ -15,3 +15,7 @@ Draft for maintainer review; not a published release.
 - Firmware mitigation is not a guarantee against updates; rollback has not been tested end-to-end.
 
 Review the [README](README.md), [installation options](INSTALLATION-OPTIONS.md), [credits](CREDITS.md) and [verification report](TEST-RESULTS.md) before use. Maintainer approval is required before merging or tagging.
+
+## Outstanding review limitations
+
+Original application: https://github.com/partridgeworks/webos-launcher . No modified IPK is supplied. Redistribution rights for embedded graphics in the current review patch remain unverified, and full SDK packaging has not been tested. This is a documentation and patch review draft, not a fully validated release.
