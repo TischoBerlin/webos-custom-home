@@ -46,7 +46,7 @@ Reference files: [manifest](config/appinfo.json), [WAM descriptor](config/wam-la
 ## Results
 
 - Custom launcher displayed as a home window, with working apps, sources and clock.
-- Home button mapped to the custom launcher through Homebrew Keybind.
+- Home button mapped to the custom launcher through LG Input Hook (key code 773 on the tested TV).
 - Return to launcher after closing apps and QuickStart+ wake tested successfully.
 - Cold boot may initially display the previous HDMI input for approximately 15 seconds.
 - Extended firmware blocking survived reboot. Update notifications stopped in repeated QuickStart+ tests, but can still appear after a network-connected cold boot.
@@ -96,7 +96,19 @@ The native LG Home executable is `/usr/bin/com.webos.app.home`. Rather than over
 
 ## 2. Validate the launcher first
 
-Install and test your compatible launcher normally. Configure the Home button using Homebrew Keybind. Verify apps, source switching and clock functionality. Do not proceed until a working WAM descriptor is available. The tested descriptor targeted `com.webosbrew.launcher-test` with instance ID `launcher-home-test`; its complete observed contents are reproduced below.
+### Home button mapping with LG Input Hook
+
+On the tested TV, open LG Input Hook (`org.webosbrew.inputhook`) and press the remote's Home button to capture its key code. The observed configuration was:
+
+| Setting | Tested value |
+| --- | --- |
+| Key code | `773` |
+| Action | Launch App |
+| Target app | Launcher (`com.webosbrew.launcher-test`) |
+
+Select the custom launcher, not the original LG Home app (`com.webos.app.home`) or HomeConnect. Verify the captured key code on your own device rather than assuming `773` is universal. The tested mapping was confirmed in the LG Input Hook UI. Verify that pressing Home opens the custom launcher before proceeding.
+
+Install and test your compatible launcher normally. Configure the Home button using LG Input Hook as described above. Verify apps, source switching and clock functionality. Do not proceed until a working WAM descriptor is available. The tested descriptor targeted `com.webosbrew.launcher-test` with instance ID `launcher-home-test`; its complete observed contents are reproduced below.
 
 The tested manual launch command was:
 
@@ -338,7 +350,7 @@ Plan recovery before enabling any hook. Keep SSH available. To disable a custom 
 chmod -x /var/lib/webosbrew/init.d/10-custom-home
 ```
 
-Restore the original Home key mapping through Homebrew Keybind. A full reboot should remove the temporary bind mount if no other hook recreates it. The original executable was not overwritten. This rollback sequence has not been tested end-to-end.
+Restore the original Home key mapping through LG Input Hook. A full reboot should remove the temporary bind mount if no other hook recreates it. The original executable was not overwritten. This rollback sequence has not been tested end-to-end.
 
 To disable the extended firmware hook, use `chmod -x /var/lib/webosbrew/init.d/20-block-fw-updates`. A full reboot clears its temporary firewall rule and hosts additions unless another component recreates them. Removing the Homebrew marker disables its built-in block on the next boot. Restore the original settings only if desired. Do not restore stale download metadata automatically. Re-enabling updates can result in loss of root.
 
