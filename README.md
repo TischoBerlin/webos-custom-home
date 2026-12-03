@@ -36,7 +36,8 @@
 
 
 **Main goal of this project was to implement a custom launcher as standin for the original one. Just wanted to provide my experience after weeks of fighting and hundrets of prompts :o)
-Would have been not possible without all the great documentations from [webOS Homebrew community](https://github.com/webosbrew) and [CleanYourTV](https://github.com/lasharor/cleanyourtv-WebOS).** 
+Would have been not possible without all the great documentations from [webOS Homebrew community](https://github.com/webosbrew) and [CleanYourTV](https://github.com/lasharor/cleanyourtv-WebOS). Might work also with other custom launchers, choosen one was just one personal prefer.** 
+
 
 
 
