@@ -1,0 +1,27 @@
+{
+  "id": "com.webosbrew.launcher-test",
+  "version": "1.0.0",
+  "vendor": "works.partridge.webos-launcher",
+  "type": "web",
+  "main": "index.html",
+  "title": "Launcher",
+  "transparent": false,
+  "icon": "icon.png",
+  "mediumIcon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "iconColor": "#050505",
+  "visible": false,
+  "disableBackHistoryAPI": true,
+  "lockable": false,
+  "hasPromotion": false,
+  "accessibility": {
+    "supportsAudioGuidance": true
+  },
+  "defaultWindowType": "card",
+  "handleScreenRemoteKey": true,
+  "appDescription": "Prepared copy of the minimalist launcher",
+  "appCategory": [
+    "home"
+  ],
+  "bgColor": "#000000"
+}
