@@ -379,3 +379,18 @@ The upstream launcher identity, installation options and code license were check
 ## Original application and distribution limits
 
 Obtain the original launcher from the [official upstream project](https://github.com/partridgeworks/webos-launcher) or its [releases](https://github.com/partridgeworks/webos-launcher/releases). This independent integration is not a replacement for upstream. The exact compatible upstream release has not been independently identified; the patch script checks the required input hash. No prebuilt IPK is distributed here. The review patch includes bundled JavaScript. Inspection found a runtime PNG data URI constructor, not an embedded PNG payload. The [upstream third-party notice](https://github.com/partridgeworks/webos-launcher/blob/main/THIRD_PARTY_NOTICES.md) has been located; exact release correspondence remains unverified. The full SDK packaging workflow remains untested.
+
+## Contributing & Acknowledgements
+
+Compatibility reports, troubleshooting findings, documentation improvements and carefully reviewed pull requests are welcome. Please include your TV model, firmware and webOS version when reporting results, and remove private information from logs. Open an [issue](https://github.com/TischoBerlin/webos-custom-home/issues) to share findings.
+
+This project builds on the extensive groundwork of the open-source webOS community. Special thanks to:
+
+- [CleanYourTV](https://github.com/lasharor/cleanyourtv-WebOS) and its contributors for their pioneering work on alternative Home integration for rooted LG TVs and for inspiring this project.
+- The [webOS Homebrew community](https://github.com/webosbrew) for the tools, knowledge and groundwork that make these modifications possible.
+- The [original webOS Launcher developers](https://github.com/partridgeworks/webos-launcher) for the launcher at the heart of this integration.
+- ChatGPT by OpenAI for AI-assisted troubleshooting, technical analysis, script development, documentation and GitHub project preparation. The project maintainer performed the practical TV tests; AI assistance is not independent hardware validation or a guarantee of correctness.
+
+## Disclaimer
+
+This is an independent community project, not affiliated with, endorsed by, or supported by LG Electronics. LG and webOS are trademarks of LG Electronics. This project describes system-level modifications on rooted televisions. Review all scripts, commands and configuration files before use, keep backups and a recovery plan, and proceed at your own risk. No warranty is provided, and compatibility beyond the documented test device is not established. See the safety warning at the beginning of this document. This disclaimer is inspired by the [CleanYourTV project](https://github.com/lasharor/cleanyourtv-WebOS).
