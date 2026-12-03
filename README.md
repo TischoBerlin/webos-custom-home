@@ -1,8 +1,35 @@
 # webOS Custom Home & Firmware Shield
 
+
+> [!WARNING]
+> ## USE AT YOUR OWN RISK – NO WARRANTY
+>
+> This project involves advanced modifications to rooted LG webOS TVs.
+>
+> **This setup has only been tested on the following device:**
+>
+> - **TV model:** LG 55NANO919PA (2021)
+> - **Firmware:** 03.53.45
+> - **webOS SDK:** 6.5.3
+> - **Hardware platform:** LM21U_DVB_EU
+>
+> Incorrect execution may result in boot loops, loss of functionality, loss of root access, data loss or a permanently unusable device (bricking).
+>
+> - Use this guide entirely at your own risk.
+> - No warranty or guarantee is provided.
+> - Compatibility with other TV models or firmware versions is not guaranteed.
+> - Modifications may affect your manufacturer's warranty.
+> - Firmware update blocking is not guaranteed to be 100% effective.
+> - Always create backups before making any changes.
+>
+> The authors and contributors accept no responsibility for damage or data loss, to the extent permitted by applicable law.
+
+
 Community field notes from a rooted LG webOS television, December 2026. Revision 0.4.
 
 > Experimental, unofficial and tested on one television only. Model and firmware are confirmed; the exact upstream launcher build remains unknown. This is a reconstruction of a working configuration, not a universal installer. Root access is required. Firmware blocking may prevent security updates. Never overwrite kernel, rootfs or TV service partitions. Do not install an unverified firmware package.
+
+
 
 ## Results
 
