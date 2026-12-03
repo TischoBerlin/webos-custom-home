@@ -352,6 +352,7 @@ To disable the extended firmware hook, use `chmod -x /var/lib/webosbrew/init.d/2
 
 ## 8. Related projects and publication notes
 
+- **webOS Launcher (original project and foundation of this integration):** https://github.com/partridgeworks/webos-launcher
 - Homebrew Channel: https://github.com/webosbrew/webos-homebrew-channel
 - Related update-cache discussion: https://github.com/webosbrew/webos-homebrew-channel/issues/96
 - CleanYourTV: https://github.com/lasharor/cleanyourtv-WebOS
