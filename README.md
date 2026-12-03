@@ -27,7 +27,7 @@
 
 ## Original project, credits & license
 
-**Heartfelt thanks to the [webos-launcher contributors](https://github.com/partridgeworks/webos-launcher). Their launcher work makes this project possible.** Please visit and support the original project. This independent Home integration is not an official upstream release.
+**Heartfelt thanks to the [webos-launcher contributors](https://github.com/partridgeworks/webos-launcher). Their launcher work was my baseline for using as standin.** Please visit and support the original project. This independent Home integration is not an official upstream release.
 
 ![Custom Home Launcher preview](launcher-preview.png)
 
@@ -35,7 +35,7 @@
 
 
 
-**Main goal of this project was to implement a custom launcher as standin for the original one. Just wanted to provide my experience after weeks of fighting and hundrets of prompts :o)
+**Main goal of this project was to implement a custom launcher as standin for the original one (independent from the custom launcher itself). Just wanted to provide my experience after weeks of fighting and hundrets of prompts :o)
 Would have been not possible without all the great documentations from [webOS Homebrew community](https://github.com/webosbrew) and [CleanYourTV](https://github.com/lasharor/cleanyourtv-WebOS). Might work also with other custom launchers, choosen one was just one personal prefer.** 
 
 
