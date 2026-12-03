@@ -31,11 +31,11 @@
 
 The recovered launcher carries an MIT license (Copyright (c) 2026 webos-launcher contributors), with third-party assets excluded. See [credits](CREDITS.md). Binary redistribution remains pending review.
 
-Community field notes from a rooted LG webOS television, December 2026. Revision 0.5 — review draft.
+Community field notes from a rooted LG webOS television, December 2026. Revision 0.5 — documentation and patch preview (review draft).
 
 ## Installation choices
 
-See [installation options](INSTALLATION-OPTIONS.md) for the experimental neutral-icon package and proposed local build. Neither new route is hardware-tested; neither is currently a complete downloadable installation route. Install the original launcher using [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop) first. Do not enable the Home hook until the separate custom app and manual WAM launch are validated.
+This revision supplies documentation and a checksum-gated local patch, not an IPK. See [local build instructions](INSTALLATION-OPTIONS.md), [patch](patches/launcher.patch), [patch script](scripts/apply-launcher-patch.py) and [verification report](TEST-RESULTS.md). Full packaging and installation remain untested; binary redistribution is on hold. Install the original launcher using [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop) first. Do not enable the Home hook until the separate custom app and manual WAM launch are validated.
 
 Reference files: [manifest](config/appinfo.json), [WAM descriptor](config/wam-launch.json), [stand-in](scripts/home-standin.sh), [boot hook](scripts/10-custom-home), [optional firmware hook](scripts/20-block-fw-updates). These are reference files, not an automatic installer.
 
@@ -63,7 +63,7 @@ Reference files: [manifest](config/appinfo.json), [WAM descriptor](config/wam-la
 
 ### Original launcher and credits
 
-The starting launcher was [partridgeworks/webos-launcher](https://github.com/partridgeworks/webos-launcher), original app ID `works.partridge.webos-launcher`. Obtain the original package from [upstream releases](https://github.com/partridgeworks/webos-launcher/releases) or search for Launcher in Homebrew Channel. Upstream describes a webOS 6 / Chrome 79 target and MIT-licensed code; third-party icons have separate rights. This guide does not redistribute the launcher or its assets. The upstream project is not responsible for our system-level modifications.
+The starting launcher was [partridgeworks/webos-launcher](https://github.com/partridgeworks/webos-launcher), original app ID `works.partridge.webos-launcher`. Obtain the original package from [upstream releases](https://github.com/partridgeworks/webos-launcher/releases) or search for Launcher in Homebrew Channel. Upstream describes a webOS 6 / Chrome 79 target and MIT-licensed code; third-party icons have separate rights. This revision includes a JavaScript patch, but no launcher IPK or separate third-party graphics. The upstream project is not responsible for our system-level modifications.
 
 Our working local variant was installed as `com.webosbrew.launcher-test`. The original app remained installed but was no longer the Home key target. A local IPK has now been recovered; the precise upstream build and reproducible packaging procedure are not yet established; installing upstream alone does not reproduce our tested variant. Do not assume changing the ID alone is sufficient.
 
@@ -90,7 +90,7 @@ The upstream author's test on an OLED C1 with webOS 6.5 is not evidence that our
 
 A rooted television, working root SSH, Homebrew Channel startup hooks under `/var/lib/webosbrew/init.d/`, and a compatible custom launcher are required. Keep an independent recovery route and backups. Do not disable SSH or change existing input hooks. Inspect existing mounts and scripts before installing anything.
 
-The tested custom launcher app ID was `com.webosbrew.launcher-test`, installed under `/media/developer/apps/usr/palm/applications/`. This ID is specific to the tested setup; it is not a publicly supplied launcher package. The launcher source is not included here. The exact working WAM descriptor and installed manifest are recorded below. Validate the local app before attempting the native Home replacement.
+The tested custom launcher app ID was `com.webosbrew.launcher-test`, installed under `/media/developer/apps/usr/palm/applications/`. This ID is specific to the tested setup; it is not a publicly supplied launcher package. A recovered JavaScript patch is included; the complete upstream project and assets are not supplied. The exact working WAM descriptor and installed manifest are recorded below. Validate the local app before attempting the native Home replacement.
 
 The native LG Home executable is `/usr/bin/com.webos.app.home`. Rather than overwriting it, the working setup bind-mounts a shell stand-in over that path. The stand-in asks WebAppMgr to launch the custom app with `defaultWindowType` set to `home`, using a locally validated JSON descriptor. SAM remains responsible for native Home lifecycle events.
 
