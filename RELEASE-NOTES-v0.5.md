@@ -18,4 +18,4 @@ Review the [README](README.md), [installation options](INSTALLATION-OPTIONS.md),
 
 ## Outstanding review limitations
 
-Original application: https://github.com/partridgeworks/webos-launcher . No modified IPK is supplied. Redistribution rights for embedded graphics in the current review patch remain unverified, and full SDK packaging has not been tested. This is a documentation and patch review draft, not a fully validated release.
+Original application: https://github.com/partridgeworks/webos-launcher . No modified IPK is supplied. No literal embedded PNG payload was found in the JavaScript; the data URI is constructed at runtime. Third-party notices remain incomplete, and full SDK packaging has not been tested. This is a documentation and patch review draft, not a fully validated release.
