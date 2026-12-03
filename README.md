@@ -25,7 +25,19 @@
 > The authors and contributors accept no responsibility for damage or data loss, to the extent permitted by applicable law.
 
 
-Community field notes from a rooted LG webOS television, December 2026. Revision 0.4.
+## Original project, credits & license
+
+**Our heartfelt thanks to the [webos-launcher contributors](https://github.com/partridgeworks/webos-launcher). Their work makes this project possible.** Please visit and support the original project. This independent Home integration is not an official upstream release.
+
+The recovered launcher carries an MIT license (Copyright (c) 2026 webos-launcher contributors), with third-party assets excluded. See [credits](CREDITS.md). Binary redistribution remains pending review.
+
+Community field notes from a rooted LG webOS television, December 2026. Revision 0.5 — review draft.
+
+## Installation choices
+
+See [installation options](INSTALLATION-OPTIONS.md) for the experimental neutral-icon package and proposed local build. Neither new route is hardware-tested; neither is currently a complete downloadable installation route. Install the original launcher using [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop) first. Do not enable the Home hook until the separate custom app and manual WAM launch are validated.
+
+Reference files: [manifest](config/appinfo.json), [WAM descriptor](config/wam-launch.json), [stand-in](scripts/home-standin.sh), [boot hook](scripts/10-custom-home), [optional firmware hook](scripts/20-block-fw-updates). These are reference files, not an automatic installer.
 
 > Experimental, unofficial and tested on one television only. Model and firmware are confirmed; the exact upstream launcher build remains unknown. This is a reconstruction of a working configuration, not a universal installer. Root access is required. Firmware blocking may prevent security updates. Never overwrite kernel, rootfs or TV service partitions. Do not install an unverified firmware package.
 
@@ -53,7 +65,7 @@ Community field notes from a rooted LG webOS television, December 2026. Revision
 
 The starting launcher was [partridgeworks/webos-launcher](https://github.com/partridgeworks/webos-launcher), original app ID `works.partridge.webos-launcher`. Obtain the original package from [upstream releases](https://github.com/partridgeworks/webos-launcher/releases) or search for Launcher in Homebrew Channel. Upstream describes a webOS 6 / Chrome 79 target and MIT-licensed code; third-party icons have separate rights. This guide does not redistribute the launcher or its assets. The upstream project is not responsible for our system-level modifications.
 
-Our working local variant was installed as `com.webosbrew.launcher-test`. The original app remained installed but was no longer the Home key target. The precise build, local source modifications and packaging procedure are not recovered; installing upstream alone does not reproduce our tested variant. Do not assume changing the ID alone is sufficient.
+Our working local variant was installed as `com.webosbrew.launcher-test`. The original app remained installed but was no longer the Home key target. A local IPK has now been recovered; the precise upstream build and reproducible packaging procedure are not yet established; installing upstream alone does not reproduce our tested variant. Do not assume changing the ID alone is sufficient.
 
 ### Compatibility record
 
